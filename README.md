@@ -47,4 +47,4 @@ The script securely prompts for the portfolio administrator password and complet
 
 ## License
 
-[MIT](LICENSE)
+Toscani Tenekeu Portfolio is free software under the [MIT License](LICENSE).
